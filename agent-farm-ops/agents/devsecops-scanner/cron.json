@@ -1,0 +1,10 @@
+{
+  "vulnerability_scan_task": {
+    "schedule": "*/10 * * * *",
+    "command": "run_secrets_audit",
+    "payload": {
+      "target_path": "/workspace",
+      "alert_channel": "slack-devops"
+    }
+  }
+}

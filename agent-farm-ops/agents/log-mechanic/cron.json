@@ -1,0 +1,9 @@
+{
+  "heartbeat_task": {
+    "schedule": "*/5 * * * *",
+    "command": "ping_telegram",
+    "payload": {
+      "message": "Log Mechanic node is reporting healthy."
+    }
+  }
+}

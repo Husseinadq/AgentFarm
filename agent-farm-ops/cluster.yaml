@@ -1,0 +1,6 @@
+# AgentFarm Global Cluster Infrastructure Configurations
+cluster_id: "agentfarm-production-01"
+region: "local-datacenter"
+shared_secrets:
+  telegram_bot_token: "placeholder-token-123456"
+  ollama_endpoint: "http://host.docker.internal:11434"

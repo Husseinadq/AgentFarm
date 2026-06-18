@@ -1,0 +1,17 @@
+agent_name: "log-mechanic"
+engine: "openclaw-core:v1.2.0"
+provider: "ollama"                  # Evaluates locally without leaking outbound telemetry
+model: "llama3.1:8b"
+channel: "telegram"
+heartbeat_interval: "5m"
+
+# Hard limits passed directly to the Linux kernel via Docker cgroups
+resources:
+  max_cpu: "1.5"
+  max_memory: "2G"
+
+# Host-to-Container storage mapping
+volumes:
+  - host_path: "/var/log/nginx"
+    container_path: "/data/logs"
+    mode: "ro"                      # Strict Read-Only protection for infrastructure data

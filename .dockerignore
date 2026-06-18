@@ -1,0 +1,8 @@
+.venv/
+.git/
+.gitignore
+daemon.py
+verify.py
+*.md
+*log*
+agent-farm-ops/

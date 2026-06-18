@@ -1,0 +1,17 @@
+agent_name: "doc-validator"
+engine: "openclaw-core:v1.2.0"
+provider: "ollama"
+model: "llama3:8b"
+channel: "discord-docs"
+heartbeat_interval: "4m"
+
+# Hard limits passed directly to the Linux kernel via Docker cgroups
+resources:
+  max_cpu: "1.0"
+  max_memory: "1G"
+
+# Mount agent-farm-ops directory as rw to validate and update docs
+volumes:
+  - host_path: "/home/hussein/Documents/future/agentsfarm/agent-farm-ops"
+    container_path: "/docs"
+    mode: "rw"

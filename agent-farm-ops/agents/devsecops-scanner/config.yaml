@@ -1,0 +1,17 @@
+agent_name: "devsecops-scanner"
+engine: "openclaw-core:v1.2.0"
+provider: "ollama"
+model: "codellama:7b"
+channel: "slack-devops"
+heartbeat_interval: "3m"
+
+# Hard limits passed directly to the Linux kernel via Docker cgroups
+resources:
+  max_cpu: "1.5"
+  max_memory: "2G"
+
+# Mount our workspace root to /workspace as read-only to scan it
+volumes:
+  - host_path: "/home/hussein/Documents/future/agentsfarm"
+    container_path: "/workspace"
+    mode: "ro"

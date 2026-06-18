@@ -1,0 +1,11 @@
+{
+  "lint_rules": {
+    "no_broken_links": true,
+    "require_h1_title": true,
+    "enforce_bullet_spacing": false
+  },
+  "exclude_patterns": [
+    "**/node_modules/**",
+    "**/.venv/**"
+  ]
+}

@@ -1,0 +1,14 @@
+agent_name: "stock-analyst"
+engine: "openclaw-core:v1.2.0"
+provider: "ollama"                  # Local evaluations
+model: "llama3.1:8b"
+channel: "telegram"
+heartbeat_interval: "2m"
+
+# Hard limits passed directly to the Linux kernel via Docker cgroups
+resources:
+  max_cpu: "1.0"
+  max_memory: "1G"
+
+# No external host volumes needed; works out of local folder mounts
+volumes: []

@@ -1,0 +1,5 @@
+ticker,company_name,target_price,alert_threshold
+GOOG,Alphabet Inc.,200.0,0.05
+AAPL,Apple Inc.,220.0,0.03
+MSFT,Microsoft Corp.,450.0,0.02
+NVDA,NVIDIA Corp.,130.0,0.04
